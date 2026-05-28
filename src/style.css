@@ -1,0 +1,139 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --primary: #171717;
+  --secondary: #F1F0E1;
+  --secondary2: rgba(241, 240, 225, 0.1);
+  --tertiary: #506385;
+  --black: #1e1e1e;
+  --purple: #843192;
+}
+
+* {
+  font-family: poppins;
+}
+
+p {
+  color: var(--secondary);
+  pointer-events: none;
+}
+
+li {
+  color: var(--secondary);
+}
+
+nav li {
+  width: 100%;
+  display: flex;
+}
+
+.nav-link {
+  padding: 20px 40px;
+  width: 100%;
+  transition: 0.3s;
+  border-bottom: 1px solid var(--secondary2);
+}
+
+.nav-link:hover {
+  background-color: var(--tertiary);
+  color: var(--primary);
+  scale: 110%;
+}
+
+@media screen {
+  
+}
+
+/* bg-[#1e1e1e33] backdrop-blur-lg */
+
+#role {
+  font-family: Geist Mono;
+}
+
+.subtext {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.tech-group {
+  background-color: var(--black);
+  padding: 16px;
+  border: 1px solid var(--secondary2);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.tech-group p {
+  font-weight: 500;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  justify-content: center;
+}
+
+.tech-stack li {
+  border: 2px solid var(--tertiary);
+  display: inline-block;
+  padding: 4px 16px;
+  border-radius: 50px;
+  background-color: var(--primary);
+  font-family: Geist Mono;
+  pointer-events: none;
+}
+
+.project-card {
+  background-color: var(--secondary2);
+  transition: 0.3s;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+}
+
+.project-card:hover {
+  scale: 105%;
+}
+
+.image {
+  position: relative;
+  max-height: 14rem;
+  overflow: hidden;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.tech-used li {
+  font-family: Geist Mono;
+  font-size: small;
+  font-weight: 500;
+  color: var(--tertiary);
+  padding: 2px 12px;
+  border: 2px solid var(--black);
+  border-radius: 50px;
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+.email {
+  color: var(--tertiary);
+  font-weight: 600;
+  font-size: large;
+  letter-spacing: 0.1rem;
+}
